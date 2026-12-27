@@ -21,7 +21,7 @@
 
 ## Работы
 
-127 проектов: 27 сайтов клиентов и 100 проектов студии.
+132 проекта: 27 сайтов клиентов и 105 проектов студии.
 https://redritmo.com/proekty/
 
 ## Связь
@@ -33,4 +33,4 @@ https://redritmo.com/proekty/
 
 ---
 
-**RedRitmo is an IT studio.** We build websites, online stores, Telegram bots, CRM, automation, AI tools and brand design for businesses. 110 priced services, 127 projects. English version: https://redritmo.com/en/
+**RedRitmo is an IT studio.** We build websites, online stores, Telegram bots, CRM, automation, AI tools and brand design for businesses. 110 priced services, 132 projects. English version: https://redritmo.com/en/
