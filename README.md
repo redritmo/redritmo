@@ -1,6 +1,6 @@
 # RedRitmo (РедРитмо)
 
-**RedRitmo — IT-студия.** Делаем на заказ сайты, интернет-магазины, Telegram-ботов, CRM, автоматизацию, ИИ-инструменты, логотипы и дизайн. 110 услуг с открытыми ценами, проекты от 10 000 ₽. Работаем удалённо по всей России, на русском и английском. Отвечаем круглосуточно.
+**RedRitmo — IT-студия.** Делаем на заказ сайты, интернет-магазины, Telegram-ботов, CRM, автоматизацию, ИИ-инструменты, логотипы и дизайн. 110 услуг с открытыми ценами, проекты от 10 000 ₽. Работаем удалённо по всей России. Сайт переведён на десять языков. Отвечаем круглосуточно.
 
 Название иногда пишут раздельно: Red Ritmo или Ред Ритмо. Это одна и та же студия. К музыкальным проектам Red Rhythm и к сварочному оборудованию Ritmo она отношения не имеет.
 
@@ -17,12 +17,12 @@
 | ИИ для документов и обращений | от 20 000 ₽ |
 | Логотип | от 10 000 ₽ |
 
-Все 110 услуг с ценами и сроками: https://redritmo.com/ceny.html
+Все 110 услуг с ценами и сроками: https://redritmo.com/ceny/
 
 ## Работы
 
-130 проектов: сайты клиентов и проекты студии.
-https://redritmo.com/Portfolio.html
+113 проектов: 27 сайтов клиентов и 86 проектов студии.
+https://redritmo.com/proekty/
 
 ## Связь
 
@@ -33,4 +33,4 @@ https://redritmo.com/Portfolio.html
 
 ---
 
-**RedRitmo is an IT studio.** We build websites, online stores, Telegram bots, CRM, automation, AI tools and brand design for businesses. 110 priced services, 130 projects. English version: https://redritmo.com/en.html
+**RedRitmo is an IT studio.** We build websites, online stores, Telegram bots, CRM, automation, AI tools and brand design for businesses. 110 priced services, 113 projects. English version: https://redritmo.com/en/
